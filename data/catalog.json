@@ -1,0 +1,52 @@
+{
+  "body": {
+    "baseSprite": "/assets/base/body.png",
+    "skinTones": [
+      "#F3D1C0",
+      "#E1B89C",
+      "#C28E6F",
+      "#8A5A3D"
+    ]
+  },
+  "hairstyles": [
+    {
+      "id": "hair-1",
+      "name": "Short Cut",
+      "img": "/assets/hair/hair1.png"
+    },
+    {
+      "id": "hair-2",
+      "name": "Ponytail",
+      "img": "/assets/hair/hair2.png"
+    },
+    {
+      "id": "hair-3",
+      "name": "Long Curls",
+      "img": "/assets/hair/hair3.png"
+    }
+  ],
+  "outfits": [
+    {
+      "id": "out-1",
+      "name": "Urban Outfit",
+      "img": "/assets/outfits/out1.png"
+    },
+    {
+      "id": "out-2",
+      "name": "Sport Outfit",
+      "img": "/assets/outfits/out2.png"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "acc-1",
+      "name": "Backpack",
+      "img": "/assets/accessories/acc1.png"
+    },
+    {
+      "id": "acc-2",
+      "name": "Glasses",
+      "img": "/assets/accessories/acc2.png"
+    }
+  ]
+}
